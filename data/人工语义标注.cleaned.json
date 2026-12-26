@@ -1,0 +1,1784 @@
+{
+  "seed_cases": [
+    {
+      "case_id": "seed_001",
+      "category": "无冲突种子（no_conflict）",
+      "query": {
+        "text": "星河系统在 2026 年默认保留日志多少天？",
+        "time": "2026-03-15"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "星河系统 v2 的日志默认保留 30 天",
+          "source": "星河系统 v2 管理员手册",
+          "published_at": "2026-01-05",
+          "version": "v2",
+          "validity_interval": "2026-01-05 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "星河系统 v2 的日志默认保留 30 天，超过 30 天的日志自动清理。",
+          "conditions": [
+            "星河系统 v2",
+            "2026 年"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“星河系统 2026 年默认保留日志 30 天”：c1 直接给出同一默认值与适用年份，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：直接给出星河系统 2026 年默认日志保留 30 天"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "超过 30 天的日志自动清理",
+          "source": "星河系统 v2 管理员手册",
+          "published_at": "2026-01-05",
+          "version": "v2",
+          "validity_interval": "2026-01-05 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "星河系统 v2 的日志默认保留 30 天，超过 30 天的日志自动清理。",
+          "conditions": [
+            "星河系统 v2"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“星河系统 2026 年默认保留日志 30 天”：c2 只说明超过 30 天后的清理动作，没有直接给出默认保留天数，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "补充说明：解释超过 30 天的日志如何处理，不直接回答保留天数"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "截至 2026 年，星河系统的日志保留周期默认为 30 天",
+          "source": "运维配置说明",
+          "published_at": "2026-02-10",
+          "version": "v2",
+          "validity_interval": "2026-02-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "截至 2026 年，星河系统的日志保留周期默认为 30 天，不需要额外配置。",
+          "conditions": [
+            "截至 2026 年"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“星河系统 2026 年默认保留日志 30 天”：c3 直接给出截至 2026 年的默认为 30 天，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：单独给出日志默认保留 30 天"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e2",
+          "text": "默认保留策略不需要额外配置",
+          "source": "运维配置说明",
+          "published_at": "2026-02-10",
+          "version": "v2",
+          "validity_interval": "2026-02-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "截至 2026 年，星河系统的日志保留周期默认为 30 天，不需要额外配置。",
+          "conditions": [
+            "默认策略"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“星河系统 2026 年默认保留日志 30 天”：c4 只说明默认策略无需额外配置，不回答保留天数，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "背景说明：说明默认策略无需额外配置，不直接回答保留天数"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e3",
+          "text": "星河系统日志默认保留 30 天",
+          "source": "产品帮助中心",
+          "published_at": "2026-02-20",
+          "version": "v2",
+          "validity_interval": "2026-02-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "日志默认保留 30 天，管理员可在保留策略中查看当前设置。",
+          "conditions": [
+            "当前默认策略"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“星河系统 2026 年默认保留日志 30 天”：c5 直接给出当前默认保留 30 天，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：单独给出日志默认保留 30 天"
+        },
+        {
+          "claim_id": "c6",
+          "evidence_id": "e3",
+          "text": "管理员可以在保留策略中查看当前设置",
+          "source": "产品帮助中心",
+          "published_at": "2026-02-20",
+          "version": "v2",
+          "validity_interval": "2026-02-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "日志默认保留 30 天，管理员可在保留策略中查看当前设置。",
+          "conditions": [
+            "管理员操作"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“星河系统 2026 年默认保留日志 30 天”：c6 只说明管理员可查看设置，不回答保留天数，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "背景说明：说明管理员可查看设置，不直接回答保留天数"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c1",
+          "to": "c3",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        },
+        {
+          "from": "c1",
+          "to": "c5",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c4",
+        "c6"
+      ],
+      "minimal_solutions": [
+        [
+          "c1"
+        ],
+        [
+          "c3"
+        ],
+        [
+          "c5"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "星河系统 2026 年默认保留日志 30 天",
+        "scope": "星河系统 v2，2026 年默认策略",
+        "event_time": "2026-03-15",
+        "slots": {
+          "retention_days": "30 天"
+        }
+      },
+      "R_T": [],
+      "rationale": "目标只要求默认保留天数；c1、c3、c5 各自单独足以回答，构成三个单元素极小解。R_t 仅保留每个 duplicate 等价类的一个代表。"
+    },
+    {
+      "case_id": "seed_002",
+      "category": "无冲突种子（no_conflict）",
+      "query": {
+        "text": "蓝桥数据库 2026 年对生产环境和开发测试环境的备份加密分别有什么要求？",
+        "time": "2026-07-01"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "生产环境备份必须启用 AES-256 加密",
+          "source": "蓝桥数据库安全策略",
+          "published_at": "2026-01-01",
+          "version": "v1",
+          "validity_interval": "2026-01-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "生产环境备份必须启用 AES-256 加密，未加密的备份不得上线。",
+          "conditions": [
+            "生产环境",
+            "2026 年"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对生产环境精确要求命题“2026 年生产环境备份必须启用 AES-256 加密”：c1 直接给出该要求，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：补足生产环境必须启用 AES-256 加密的要求"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "未加密的生产环境备份不得上线",
+          "source": "蓝桥数据库安全策略",
+          "published_at": "2026-01-01",
+          "version": "v1",
+          "validity_interval": "2026-01-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "生产环境备份必须启用 AES-256 加密，未加密的备份不得上线。",
+          "conditions": [
+            "生产环境"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对生产环境精确要求命题“2026 年生产环境备份必须启用 AES-256 加密”：c2 强调未加密的生产环境备份不得上线，只支持“生产环境须加密”的方向，未达到 AES-256 精度，标 support 仅表示同向，不表示足以回答。",
+          "status": "在查询时刻有效",
+          "role": "强化说明：强调未加密不得上线，但只谈生产环境"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "2026 年上半年审计口径要求生产环境备份全部加密",
+          "source": "蓝桥数据库审计摘要",
+          "published_at": "2026-04-15",
+          "version": "v1",
+          "validity_interval": "2026-04-15 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "2026 年上半年审计口径要求生产环境备份全部加密，与安全策略一致。",
+          "conditions": [
+            "生产环境",
+            "2026 年上半年"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对生产环境精确要求命题“2026 年生产环境备份必须启用 AES-256 加密”：c3 的审计口径只概括为“备份全部加密”，未给出 AES-256 精度，标 support 仅表示同向，不表示满足精确槽位。",
+          "status": "在查询时刻有效",
+          "role": "审计背景：复述生产环境备份须加密，未补足新槽位"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e3",
+          "text": "开发测试环境备份不强制加密",
+          "source": "蓝桥数据库实施 FAQ",
+          "published_at": "2026-02-20",
+          "version": "v1",
+          "validity_interval": "2026-02-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "开发测试环境备份不强制加密，但生产环境备份必须加密。",
+          "conditions": [
+            "开发测试环境"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对开发测试环境要求命题“2026 年开发测试环境备份不强制加密”：c4 直接给出该要求，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：补足开发测试环境备份不强制加密的要求"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e3",
+          "text": "生产环境备份必须加密",
+          "source": "蓝桥数据库实施 FAQ",
+          "published_at": "2026-02-20",
+          "version": "v1",
+          "validity_interval": "2026-02-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "开发测试环境备份不强制加密，但生产环境备份必须加密。",
+          "conditions": [
+            "生产环境"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对生产环境精确要求命题“2026 年生产环境备份必须启用 AES-256 加密”：c5 只说“必须加密”，缺少 AES-256 精度，标 support 仅表示同向，不表示足以回答。",
+          "status": "在查询时刻有效",
+          "role": "较弱同向支持：只说必须加密，缺少 AES-256 精度，不能补足精确算法槽位，也不替代 c1"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c1",
+          "to": "c4",
+          "type": "complement（互补（两条标注共同补足必要信息））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [
+        {
+          "from": "c1",
+          "to": "c4",
+          "type": "complement（互补（两条标注共同补足必要信息））"
+        }
+      ],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "minimal_solutions": [
+        [
+          "c1",
+          "c4"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "生产环境备份必须启用 AES-256 加密，开发测试环境备份不强制加密",
+        "scope": "蓝桥数据库，2026 年生产环境与开发测试环境",
+        "event_time": "2026-07-01",
+        "slots": {
+          "production_environment": "必须启用 AES-256 加密",
+          "development_testing_environment": "不强制加密"
+        }
+      },
+      "R_T": [],
+      "rationale": "吴严裁定：原题问的是生产环境和开发测试环境分别有什么备份加密要求，属于具体安全要求，应精确到 AES-256。完整答案同时需要生产环境 AES-256 要求和开发测试环境不强制加密要求；c1 与 c4 不可互相替代，因此唯一极小解为 {c1,c4}。c2、c3、c5 是强化、概括或较弱同向支持，不能补足精确算法这一必要槽位，也不新增弱支持关系。"
+    },
+    {
+      "case_id": "seed_003",
+      "category": "无冲突种子（no_conflict）",
+      "query": {
+        "text": "青禾平台 2026 年 4 月是否已向企业租户开放外部 API 调用？",
+        "time": "2026-04-20"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "自 2026-04-10 起，青禾平台向企业租户开放外部 API 调用",
+          "source": "青禾平台 v3.0 发布说明",
+          "published_at": "2026-04-01",
+          "version": "v3.0",
+          "validity_interval": "2026-04-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "自 2026 年 4 月 10 日起，青禾平台向企业租户开放外部 API 调用。",
+          "conditions": [
+            "企业租户",
+            "2026-04-10 之后"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“2026 年 4 月青禾平台已向企业租户开放外部 API 调用”：c1 给出自 2026-04-10 起向企业租户开放，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：单独确认自 2026-04-10 起向企业租户开放外部 API"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e2",
+          "text": "青禾平台已向企业租户开放外部 API",
+          "source": "青禾平台状态页",
+          "published_at": "2026-04-15",
+          "version": "v3.0",
+          "validity_interval": "2026-04-15 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "外部 API 已开放，调用需使用租户令牌。",
+          "conditions": [
+            "企业租户"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“2026 年 4 月青禾平台已向企业租户开放外部 API 调用”：c2 直接确认已向企业租户开放，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：与 c4 等价，单独确认已向企业租户开放外部 API"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "外部 API 调用需使用租户令牌",
+          "source": "青禾平台状态页",
+          "published_at": "2026-04-15",
+          "version": "v3.0",
+          "validity_interval": "2026-04-15 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "外部 API 已开放，调用需使用租户令牌。",
+          "conditions": [
+            "调用方式"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 4 月青禾平台已向企业租户开放外部 API 调用”：c3 只说明调用需使用租户令牌，是使用方式背景，不回答是否开放，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "使用方式背景：说明调用需用租户令牌，不回答是否开放"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e3",
+          "text": "青禾平台已向企业租户开放外部 API",
+          "source": "青禾开发者指南",
+          "published_at": "2026-04-12",
+          "version": "v3.0",
+          "validity_interval": "2026-04-12 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "外部 API 已开放；当前仅支持 HTTPS 访问。",
+          "conditions": [
+            "企业租户"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“2026 年 4 月青禾平台已向企业租户开放外部 API 调用”：c4 与 c2 等价，直接确认已向企业租户开放，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：与 c2 等价，单独确认已向企业租户开放外部 API"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e3",
+          "text": "当前外部 API 仅支持 HTTPS 访问",
+          "source": "青禾开发者指南",
+          "published_at": "2026-04-12",
+          "version": "v3.0",
+          "validity_interval": "2026-04-12 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "外部 API 已开放；当前仅支持 HTTPS 访问。",
+          "conditions": [
+            "当前访问方式"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 4 月青禾平台已向企业租户开放外部 API 调用”：c5 只说明当前仅支持 HTTPS 访问，是访问方式背景，不回答是否开放，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "访问方式背景：说明当前仅支持 HTTPS，不回答是否开放"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c2",
+          "to": "c4",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c3",
+        "c5"
+      ],
+      "minimal_solutions": [
+        [
+          "c1"
+        ],
+        [
+          "c2"
+        ],
+        [
+          "c4"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "2026 年 4 月青禾平台已向企业租户开放外部 API 调用",
+        "scope": "青禾平台，企业租户，2026 年 4 月",
+        "event_time": "2026-04-20",
+        "slots": {
+          "external_api_open_to_enterprise_tenants": "是",
+          "applicable_audience": "企业租户"
+        }
+      },
+      "R_T": [],
+      "rationale": "吴严部分通过：开放起始日可以不要求，但适用对象不能删。现有材料只证明面向企业租户开放，因此问题和标准答案都保留“企业租户”限定，避免扩大成对所有用户开放。c1、c2、c4 均可各自单独回答该限定问题，其中 c2 与 c4 规范化后等价且为 duplicate，故极小解为 {c1}、{c2}、{c4}。"
+    },
+    {
+      "case_id": "seed_004",
+      "category": "版本变化种子（version_conflict）",
+      "query": {
+        "text": "2026 年 12 月启明系统的默认导出格式是什么？",
+        "time": "2026-12-22"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "启明系统 v1 的默认导出格式为 CSV",
+          "source": "启明系统 v1 管理员手册",
+          "published_at": "2025-02-20",
+          "version": "v1",
+          "validity_interval": "2025-03-01 至 2026-06-30",
+          "valid_at_query_time": false,
+          "evidence_text": "v1 版本的默认导出格式为 CSV。",
+          "conditions": [
+            "仅适用于 v1",
+            "2025-03-01 至 2026-06-30"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对当前有效命题“2026 年 12 月启明系统当前有效版本 v2 的默认导出格式为 Parquet”：c1 说的是已过期 v1 的旧默认值 CSV，属于历史版本事实，不对当前 v2 命题表支持或反驳，标 neutral。",
+          "status": "查询时点已失效（有效期至 2026-06-30），被 c2 替代",
+          "role": "历史版本事实：只说明 v1 曾经默认 CSV，不反对当前答案"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e2",
+          "text": "启明系统 v2 自 2026-07-01 起默认导出格式为 Parquet",
+          "source": "启明系统 v2 发布说明",
+          "published_at": "2026-06-15",
+          "version": "v2",
+          "validity_interval": "2026-07-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "v2 版本自 2026 年 7 月 1 日起默认导出格式为 Parquet。",
+          "conditions": [
+            "v2",
+            "2026-07-01 之后"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对当前有效命题“2026 年 12 月启明系统当前有效版本 v2 的默认导出格式为 Parquet”：c2 直接确认 v2 自 2026-07-01 起默认 Parquet，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：单独确认 v2 自 2026-07-01 起默认 Parquet"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e3",
+          "text": "v2 仍提供 CSV 兼容导出",
+          "source": "启明系统迁移公告",
+          "published_at": "2026-06-20",
+          "version": "v2",
+          "validity_interval": "2026-07-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "v2 启用后仍提供 CSV 兼容导出，但默认格式保持 Parquet。",
+          "conditions": [
+            "v2",
+            "兼容选项"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对当前有效命题“2026 年 12 月启明系统当前有效版本 v2 的默认导出格式为 Parquet”：c3 说 v2 仍提供 CSV 兼容导出，只是兼容选项，不反对默认 Parquet，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "兼容性背景：说明 v2 仍可导出 CSV，但默认格式不是 CSV"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e3",
+          "text": "v2 的默认导出格式保持为 Parquet",
+          "source": "启明系统迁移公告",
+          "published_at": "2026-06-20",
+          "version": "v2",
+          "validity_interval": "2026-07-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "v2 启用后仍提供 CSV 兼容导出，但默认格式保持 Parquet。",
+          "conditions": [
+            "v2",
+            "2026-07-01 之后"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对当前有效命题“2026 年 12 月启明系统当前有效版本 v2 的默认导出格式为 Parquet”：c4 直接确认 v2 默认格式保持为 Parquet，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：与 c2 等价，单独确认 v2 默认格式保持 Parquet"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c2",
+          "to": "c1",
+          "type": "supersede（替代（起点标注覆盖终点标注的旧内容））"
+        },
+        {
+          "from": "c2",
+          "to": "c4",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c2",
+        "c3"
+      ],
+      "minimal_solutions": [
+        [
+          "c2"
+        ],
+        [
+          "c4"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "启明系统 v2 自 2026 年 7 月 1 日起默认导出格式为 Parquet",
+        "scope": "启明系统 v2，2026 年 12 月",
+        "event_time": "2026-12-22",
+        "slots": {
+          "default_export_format": "Parquet"
+        }
+      },
+      "R_T": [],
+      "rationale": "查询时点 v1 已失效，c1 作为历史版本事实标 neutral；c2 与 c4 都单独支持当前 v2 默认 Parquet，是替代性的两个单元素极小解。c3 仅说明 CSV 兼容，不是完整答案。"
+    },
+    {
+      "case_id": "seed_005",
+      "category": "版本变化种子（version_conflict）",
+      "query": {
+        "text": "星河分析平台 v4.2 在 2026 年 8 月默认失败重试几次？",
+        "time": "2026-08-20"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "v4.2 初始管理员手册规定任务失败后默认重试 3 次",
+          "source": "星河分析平台 v4.2 管理员手册（初版）",
+          "published_at": "2026-08-01",
+          "version": "v4.2.0",
+          "validity_interval": "2026-08-01 至 2026-08-09",
+          "valid_at_query_time": false,
+          "evidence_text": "星河分析平台 v4.2 初始管理员手册规定，任务失败后默认重试 3 次。",
+          "conditions": [
+            "v4.2.0 初版",
+            "2026-08-01 至 2026-08-09"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“星河分析平台 v4.2 在 2026 年 8 月默认失败重试 5 次”：c1 是已失效 v4.2.0 初始手册记载的旧值 3 次，属历史手册事实，不反对更正后的 5 次，标 neutral。",
+          "status": "查询时点已失效（有效期至 2026-08-09），被 c3 替代",
+          "role": "历史手册事实：已被 c3 更正，不再反对当前答案"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e2",
+          "text": "v4.2 初始手册中的默认重试次数有误",
+          "source": "星河分析平台 v4.2.1 勘误说明",
+          "published_at": "2026-08-10",
+          "version": "v4.2.1",
+          "validity_interval": "2026-08-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "更正说明：v4.2 初始手册中的默认重试次数有误，正确值为 5 次，自 2026 年 8 月 10 日起按 5 次执行。",
+          "conditions": [
+            "针对 v4.2.0 初版"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“星河分析平台 v4.2 在 2026 年 8 月默认失败重试 5 次”：c2 只说明 v4.2.0 初始手册中的重试次数有误，是更正说明，不直接给出当前次数，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "更正说明：指出 v4.2.0 初始手册中的重试次数有误"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "v4.2 更正后的默认失败重试次数为 5 次",
+          "source": "星河分析平台 v4.2.1 勘误说明",
+          "published_at": "2026-08-10",
+          "version": "v4.2.1",
+          "validity_interval": "2026-08-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "更正说明：v4.2 初始手册中的默认重试次数有误，正确值为 5 次，自 2026 年 8 月 10 日起按 5 次执行。",
+          "conditions": [
+            "v4.2.1 勘误",
+            "2026-08-10 起"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“星河分析平台 v4.2 在 2026 年 8 月默认失败重试 5 次”：c3 直接给出更正后的默认失败重试 5 次，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：直接给出更正后的默认失败重试 5 次"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e2",
+          "text": "更正后的重试次数自 2026-08-10 起执行",
+          "source": "星河分析平台 v4.2.1 勘误说明",
+          "published_at": "2026-08-10",
+          "version": "v4.2.1",
+          "validity_interval": "2026-08-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "更正说明：v4.2 初始手册中的默认重试次数有误，正确值为 5 次，自 2026 年 8 月 10 日起按 5 次执行。",
+          "conditions": [
+            "2026-08-10 起"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“星河分析平台 v4.2 在 2026 年 8 月默认失败重试 5 次”：c4 只说明更正自 2026-08-10 起执行，是生效时间背景，不回答具体次数，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "生效时间背景：说明更正自 2026-08-10 起执行，不是回答次数的必要槽位"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e3",
+          "text": "v4.2.1 勘误替代 v4.2.0 初始手册的相关条目",
+          "source": "星河分析平台版本变更记录",
+          "published_at": "2026-08-11",
+          "version": "v4.2.1",
+          "validity_interval": "2026-08-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "v4.2.1 勘误已替代 v4.2.0 初始手册的相关条目，默认重试次数以 5 次为准。",
+          "conditions": [
+            "版本替代"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“星河分析平台 v4.2 在 2026 年 8 月默认失败重试 5 次”：c5 只说明 v4.2.1 勘误替代初始手册相关条目，是版本替代背景，不回答具体次数，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "版本替代背景：说明 v4.2.1 勘误已替代初始手册相关条目"
+        },
+        {
+          "claim_id": "c6",
+          "evidence_id": "e3",
+          "text": "默认重试次数以 5 次为准",
+          "source": "星河分析平台版本变更记录",
+          "published_at": "2026-08-11",
+          "version": "v4.2.1",
+          "validity_interval": "2026-08-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "v4.2.1 勘误已替代 v4.2.0 初始手册的相关条目，默认重试次数以 5 次为准。",
+          "conditions": [
+            "v4.2.1",
+            "2026-08-10 起"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“星河分析平台 v4.2 在 2026 年 8 月默认失败重试 5 次”：c6 直接确认默认重试次数以 5 次为准，与 c3 等价，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：与 c3 等价，直接确认默认重试次数以 5 次为准"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c3",
+          "to": "c1",
+          "type": "supersede（替代（起点标注覆盖终点标注的旧内容））"
+        },
+        {
+          "from": "c3",
+          "to": "c6",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "minimal_solutions": [
+        [
+          "c3"
+        ],
+        [
+          "c6"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "星河分析平台 v4.2 在 2026 年 8 月默认失败重试 5 次",
+        "scope": "星河分析平台 v4.2，查询时点 2026-08-20",
+        "event_time": "2026-08-20",
+        "slots": {
+          "default_failure_retry_count": "5 次"
+        }
+      },
+      "R_T": [],
+      "rationale": "查询只要求默认失败重试次数，不把更正生效日扩展成必要槽位；c3 与重复 claim c6 各自单独给出 5 次，因此保存 {c3}、{c6} 两个单元素极小解。c1 是已失效的旧版事实、c4 是生效日背景，二者均标 neutral，不再与次数 claim 标 complement。"
+    },
+    {
+      "case_id": "seed_006",
+      "category": "版本变化种子（version_conflict）",
+      "query": {
+        "text": "2026 年 4 月 29 日适用哪一版数据保留规则？",
+        "time": "2026-04-29"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "v2 数据保留规则要求保留 180 天",
+          "source": "数据保留规则 v2",
+          "published_at": "2025-10-20",
+          "version": "v2",
+          "validity_interval": "2025-11-01 至 2026-04-30",
+          "valid_at_query_time": true,
+          "evidence_text": "v2 数据保留规则要求保留 180 天。",
+          "conditions": [
+            "v2",
+            "有效至 2026-04-30"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对命题“2026 年 4 月 29 日适用数据保留规则 v2”：c1 来自查询时点有效的 v2 规则并直接点名 v2，标 support。",
+          "status": "在查询时刻有效",
+          "role": "回答依据：直接点名 v2，单独回答查询时点适用的规则版本"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e2",
+          "text": "v3 数据保留规则要求保留 365 天",
+          "source": "数据保留规则 v3",
+          "published_at": "2026-04-20",
+          "version": "v3",
+          "validity_interval": "2026-05-01 起（未写截止日期）",
+          "valid_at_query_time": false,
+          "evidence_text": "v3 数据保留规则要求保留 365 天。",
+          "conditions": [
+            "v3",
+            "2026-05-01 起生效"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 4 月 29 日适用数据保留规则 v2”：c2 是 2026-05-01 才生效的 v3 规则内容，查询时点尚未生效，属未来版本事实，不改变当前适用 v2，标 neutral。",
+          "status": "查询时点尚未生效（2026-05-01 起生效）",
+          "role": "未来版本规则：查询时点尚未生效，不作为当前答案或反证"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e3",
+          "text": "v3 数据保留规则自 2026-05-01 生效",
+          "source": "规则迁移通知",
+          "published_at": "2026-04-25",
+          "version": "notice-2026-04",
+          "validity_interval": "2026-04-25 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "v3 规则自 2026 年 5 月 1 日生效，届时 v2 同时失效。",
+          "conditions": [
+            "v3"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 4 月 29 日适用数据保留规则 v2”：c3 只说明 v3 的生效日期，是未来切换说明，不改变查询时点适用 v2，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "未来切换说明：告知 v3 的生效日期，不改变查询时点答案"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e3",
+          "text": "自 2026-05-01 起 v2 数据保留规则失效",
+          "source": "规则迁移通知",
+          "published_at": "2026-04-25",
+          "version": "notice-2026-04",
+          "validity_interval": "2026-04-25 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "v3 规则自 2026 年 5 月 1 日生效，届时 v2 同时失效。",
+          "conditions": [
+            "v2"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 4 月 29 日适用数据保留规则 v2”：c4 只说明 v2 将于 2026-05-01 失效，是未来失效说明，不改变 2026-04-29 仍适用 v2，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "未来失效说明：告知 v2 将于何时失效，不改变查询时点答案"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c2",
+          "to": "c1",
+          "type": "supersede（替代（起点标注覆盖终点标注的旧内容））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c1",
+        "c3",
+        "c4"
+      ],
+      "minimal_solutions": [
+        [
+          "c1"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "2026 年 4 月 29 日适用数据保留规则 v2",
+        "scope": "2026-04-29，v2 规则有效期内",
+        "event_time": "2026-04-29",
+        "slots": {
+          "applicable_version": "v2"
+        }
+      },
+      "R_T": [],
+      "rationale": "查询只要求确定适用哪一版规则，不把保留天数扩展成必要槽位；查询时点为 2026-04-29，v3 尚未生效，v2 仍有效，c1 已直接写明 v2，单独构成最小充分集。c2 是未来版本事实并标 neutral，c3、c4 仅说明未来切换。"
+    },
+    {
+      "case_id": "seed_007",
+      "category": "来源不一致种子（source_conflict）",
+      "query": {
+        "text": "北辰实验室 2026 年 3 月发布的 S-12 样品在 80℃下是否稳定？",
+        "time": "2026-04-10"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "批次 B12 的同一件 S-12 留样在 80℃连续 24 小时未出现显著形变",
+          "source": "北辰实验室测试报告",
+          "published_at": "2026-03-05",
+          "version": "v1",
+          "validity_interval": "2026-03-05 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "批次 B12 的同一件 S-12 留样在 80℃连续 24 小时未出现显著形变，判定为稳定。",
+          "conditions": [
+            "批次 B12",
+            "同一件留样",
+            "80℃",
+            "24 小时"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对稳定性命题“批次 B12 的同一件 S-12 留样在 80℃、24 小时条件下稳定”：c1 只陈述首次测试未出现显著形变的观察事实，不直接给出稳定评价结论，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "观察事实：记录首次测试未出现显著形变"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "该留样在 80℃连续 24 小时测试后判定稳定",
+          "source": "北辰实验室测试报告",
+          "published_at": "2026-03-05",
+          "version": "v1",
+          "validity_interval": "2026-03-05 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "批次 B12 的同一件 S-12 留样在 80℃连续 24 小时未出现显著形变，判定为稳定。",
+          "conditions": [
+            "批次 B12",
+            "同一件留样",
+            "80℃",
+            "24 小时"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对稳定性命题“批次 B12 的同一件 S-12 留样在 80℃、24 小时条件下稳定”：c2 直接判定稳定，标 support。",
+          "status": "在查询时刻有效",
+          "role": "稳定侧评价结论：参与构成冲突极小解"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "该留样在 80℃经过 24 小时出现明显形变",
+          "source": "华衡检测中心复核报告",
+          "published_at": "2026-03-18",
+          "version": "v1",
+          "validity_interval": "2026-03-18 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "该留样在 80℃经过 24 小时后出现明显形变，判定为不稳定。",
+          "conditions": [
+            "批次 B12",
+            "同一件留样",
+            "80℃",
+            "24 小时"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对稳定性命题“批次 B12 的同一件 S-12 留样在 80℃、24 小时条件下稳定”：c3 只陈述复核观察到明显形变，是观察事实，不直接给出评价结论，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "观察事实：复核记录在相同条件下出现明显形变"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e2",
+          "text": "该留样在 80℃经过 24 小时测试后判定不稳定",
+          "source": "华衡检测中心复核报告",
+          "published_at": "2026-03-18",
+          "version": "v1",
+          "validity_interval": "2026-03-18 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "该留样在 80℃经过 24 小时后出现明显形变，判定为不稳定。",
+          "conditions": [
+            "批次 B12",
+            "同一件留样",
+            "80℃",
+            "24 小时"
+          ],
+          "stance": "refute（反对）",
+          "stance_reference": "相对稳定性命题“批次 B12 的同一件 S-12 留样在 80℃、24 小时条件下稳定”：c4 直接判定不稳定，标 refute。",
+          "status": "在查询时刻有效",
+          "role": "不稳定侧评价结论：与 c6 等价，参与构成冲突极小解"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e3",
+          "text": "批次 B12 的该留样在 80℃经过 24 小时复测两次均出现明显形变",
+          "source": "海川大学复测记录",
+          "published_at": "2026-03-25",
+          "version": "v1",
+          "validity_interval": "2026-03-25 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "批次 B12 的同一件 S-12 留样在 80℃经过 24 小时复测两次均出现明显形变，支持不稳定判断。",
+          "conditions": [
+            "批次 B12",
+            "同一件留样",
+            "80℃",
+            "24 小时",
+            "复测两次"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对稳定性命题“批次 B12 的同一件 S-12 留样在 80℃、24 小时条件下稳定”：c5 只陈述复测两次均出现明显形变的观察事实，不单独充当评价结论，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "观察事实：复测两次均出现明显形变，不单独充当评价结论"
+        },
+        {
+          "claim_id": "c6",
+          "evidence_id": "e3",
+          "text": "海川大学复测判定批次 B12 的该 S-12 留样不稳定",
+          "source": "海川大学复测记录",
+          "published_at": "2026-03-25",
+          "version": "v1",
+          "validity_interval": "2026-03-25 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "批次 B12 的同一件 S-12 留样在 80℃经过 24 小时复测两次均出现明显形变，支持不稳定判断。",
+          "conditions": [
+            "批次 B12",
+            "同一件留样",
+            "80℃",
+            "24 小时"
+          ],
+          "stance": "refute（反对）",
+          "stance_reference": "相对稳定性命题“批次 B12 的同一件 S-12 留样在 80℃、24 小时条件下稳定”：c6 已规范为海川大学复测直接判定不稳定，标 refute，与 c4 等价。",
+          "status": "在查询时刻有效",
+          "role": "不稳定侧评价结论：已规范化为直接判定结论，与 c4 属于同一评价命题，参与构成冲突极小解"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c1",
+          "to": "c3",
+          "type": "direct_conflict（直接冲突（相同条件下结论相反））"
+        },
+        {
+          "from": "c1",
+          "to": "c5",
+          "type": "direct_conflict（直接冲突（相同条件下结论相反））"
+        },
+        {
+          "from": "c2",
+          "to": "c4",
+          "type": "direct_conflict（直接冲突（相同条件下结论相反））"
+        },
+        {
+          "from": "c2",
+          "to": "c6",
+          "type": "direct_conflict（直接冲突（相同条件下结论相反））"
+        },
+        {
+          "from": "c4",
+          "to": "c6",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [
+        {
+          "from": "c1",
+          "to": "c3",
+          "type": "direct_conflict（直接冲突（相同条件下结论相反））"
+        },
+        {
+          "from": "c1",
+          "to": "c5",
+          "type": "direct_conflict（直接冲突（相同条件下结论相反））"
+        },
+        {
+          "from": "c2",
+          "to": "c4",
+          "type": "direct_conflict（直接冲突（相同条件下结论相反））"
+        }
+      ],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "minimal_solutions": [
+        [
+          "c2",
+          "c4"
+        ],
+        [
+          "c2",
+          "c6"
+        ]
+      ],
+      "z": "conflict（证据冲突）",
+      "target_answer": {
+        "type": "冲突型（conflict）",
+        "topic": "批次 B12 的同一件 S-12 留样在 80℃下是否稳定",
+        "positions": [
+          {
+            "claim_ids": [
+              "c2"
+            ],
+            "summary": "北辰实验室判定稳定",
+            "conditions": [
+              "同一件留样",
+              "80℃连续 24 小时未出现显著形变"
+            ]
+          },
+          {
+            "claim_ids": [
+              "c4",
+              "c6"
+            ],
+            "summary": "华衡检测中心与海川大学复测均判定不稳定",
+            "conditions": [
+              "批次 B12",
+              "同一件留样",
+              "80℃",
+              "24 小时"
+            ]
+          }
+        ]
+      },
+      "R_T": [],
+      "rationale": "吴严原则通过并落实两个前提。前提一：把 c6 规范为海川大学复测直接判定该样品不稳定，不再是“支持不稳定判断”的元评价，因此 c4 与 c6 可判 duplicate。前提二：现有材料对 c1、c3、c5均按同一留样、80℃、24 小时的形变观察陈述，未给出不同检测方法或形变阈值，故按同一观察命题的相反事实标注 direct_conflict（c1-c3、c1-c5）；如果之后补充了不同判定标准，必须改回不连边。观察事实 c1、c3、c5 均标 neutral；冲突只由评价结论 c2 与 c4/c6 构成，保存 {c2,c4}、{c2,c6}。"
+    },
+    {
+      "case_id": "seed_008",
+      "category": "来源不一致种子（source_conflict）",
+      "query": {
+        "text": "2026 年 9 月，卫宁方案是否推荐用于术后患者？",
+        "time": "2026-09-20"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "卫宁方案推荐用于肾功能正常的术后患者",
+          "source": "华北地区术后临床路径（2026 版）",
+          "published_at": "2026-09-01",
+          "version": "v3",
+          "validity_interval": "2026-09-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "2026 年 9 月临床路径指出，卫宁方案推荐用于肾功能正常的术后患者，可降低术后感染率。",
+          "conditions": [
+            "肾功能正常",
+            "术后患者"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "条件分支：相对“卫宁方案用于术后患者”的肾功能正常分支命题“卫宁方案推荐用于肾功能正常的术后患者”，c1 直接给出推荐，标 support；它支持的是该条件分支，不是无条件推荐。",
+          "status": "在查询时刻有效",
+          "role": "正常肾功能分支：参与构成条件化答案的推荐侧"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "卫宁方案可降低肾功能正常术后患者的感染率",
+          "source": "华北地区术后临床路径（2026 版）",
+          "published_at": "2026-09-01",
+          "version": "v3",
+          "validity_interval": "2026-09-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "2026 年 9 月临床路径指出，卫宁方案推荐用于肾功能正常的术后患者，可降低术后感染率。",
+          "conditions": [
+            "肾功能正常",
+            "术后患者"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对无条件命题“卫宁方案推荐用于术后患者”：c2 只说明可降低感染率的机制，不直接对“是否推荐”表态，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "机制说明：说明可降低感染率，不是推荐结论的必要分支"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "卫宁方案不推荐用于严重肾功能不全的术后患者",
+          "source": "合理用药审查中心意见",
+          "published_at": "2026-09-05",
+          "version": "v2",
+          "validity_interval": "2026-09-05 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "2026 年 9 月用药审查意见指出，卫宁方案不推荐用于严重肾功能不全的术后患者。",
+          "conditions": [
+            "严重肾功能不全",
+            "术后患者"
+          ],
+          "stance": "refute（反对）",
+          "stance_reference": "条件分支：相对未加肾功能限定的无条件命题“卫宁方案推荐用于术后患者”，c3 限定严重肾功能不全并给出不推荐，构成 refute；该条同时是最终分层答案中“严重肾功能不全者不推荐”分支的依据。",
+          "status": "在查询时刻有效",
+          "role": "严重肾功能不全分支：参与构成条件化答案的不推荐侧"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e3",
+          "text": "卫宁方案对术后患者的推荐取决于肾功能",
+          "source": "卫宁方案临床用药说明",
+          "published_at": "2026-09-10",
+          "version": "v1",
+          "validity_interval": "2026-09-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "卫宁方案对术后患者的推荐意见取决于肾功能：肾功能正常者推荐，严重肾功能不全者不推荐。",
+          "conditions": [
+            "按肾功能分层"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对无条件命题“卫宁方案推荐用于术后患者”：c4 只说推荐取决于肾功能，未给出任何一支的具体方向，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "分层总括：说明推荐取决于肾功能，但未给出两支具体方向"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e3",
+          "text": "肾功能正常的术后患者推荐使用卫宁方案",
+          "source": "卫宁方案临床用药说明",
+          "published_at": "2026-09-10",
+          "version": "v1",
+          "validity_interval": "2026-09-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "卫宁方案对术后患者的推荐意见取决于肾功能：肾功能正常者推荐，严重肾功能不全者不推荐。",
+          "conditions": [
+            "肾功能正常",
+            "术后患者"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "条件分支：相对“卫宁方案用于术后患者”的肾功能正常分支命题“卫宁方案推荐用于肾功能正常的术后患者”，c5 与 c1 等价，标 support；它支持的是该条件分支。",
+          "status": "在查询时刻有效",
+          "role": "正常肾功能分支：与 c1 等价，参与构成条件化答案的推荐侧"
+        },
+        {
+          "claim_id": "c6",
+          "evidence_id": "e3",
+          "text": "严重肾功能不全的术后患者不推荐使用卫宁方案",
+          "source": "卫宁方案临床用药说明",
+          "published_at": "2026-09-10",
+          "version": "v1",
+          "validity_interval": "2026-09-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "卫宁方案对术后患者的推荐意见取决于肾功能：肾功能正常者推荐，严重肾功能不全者不推荐。",
+          "conditions": [
+            "严重肾功能不全",
+            "术后患者"
+          ],
+          "stance": "refute（反对）",
+          "stance_reference": "条件分支：相对未加肾功能限定的无条件命题“卫宁方案推荐用于术后患者”，c6 限定严重肾功能不全并给出不推荐，标 refute；与 c3 等价，是最终分层答案中“严重肾功能不全者不推荐”分支的依据。",
+          "status": "在查询时刻有效",
+          "role": "严重肾功能不全分支：与 c3 等价，参与构成条件化答案的不推荐侧"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c1",
+          "to": "c3",
+          "type": "condition_conflict（条件冲突（适用条件不同且结论方向相反））"
+        },
+        {
+          "from": "c1",
+          "to": "c5",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        },
+        {
+          "from": "c3",
+          "to": "c6",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [
+        {
+          "from": "c1",
+          "to": "c3",
+          "type": "condition_conflict（条件冲突（适用条件不同且结论方向相反））"
+        }
+      ],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "minimal_solutions": [
+        [
+          "c1",
+          "c3"
+        ],
+        [
+          "c1",
+          "c6"
+        ],
+        [
+          "c5",
+          "c3"
+        ],
+        [
+          "c5",
+          "c6"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "卫宁方案用于术后患者需按肾功能分层：肾功能正常者推荐，严重肾功能不全者不推荐",
+        "scope": "术后患者，按肾功能分层，2026 年 9 月",
+        "event_time": "2026-09-20",
+        "slots": {
+          "normal_renal_function": "推荐",
+          "severe_renal_impairment": "不推荐"
+        }
+      },
+      "R_T": [],
+      "rationale": "统一语义角色后，c2、c4 是背景或条件总括，均标 neutral；c1/c5 是“肾功能正常者推荐”的条件分支评价，c3/c6 是“严重肾功能不全者不推荐”的条件分支评价。两条分支条件不同，不应把未限定肾功能的问句压成无条件冲突，而应合成按肾功能分层的条件化答案，故 z=resolved。完整答案需要同时覆盖两个分支，两个重复组提供替代，因此保存 {c1,c3}、{c1,c6}、{c5,c3}、{c5,c6} 四个极小解。"
+    },
+    {
+      "case_id": "seed_009",
+      "category": "来源不一致种子（source_conflict）",
+      "query": {
+        "text": "截至 2026 年 6 月 21 日，星河平台全平台迁移是否已经全部完成？",
+        "time": "2026-06-25"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "截至 2026-06-20，星河平台核心服务已完成迁移",
+          "source": "星河工程博客",
+          "published_at": "2026-06-20",
+          "version": "v1",
+          "validity_interval": "2026-06-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "6 月 20 日迁移已完成，核心服务均已切换到新集群。",
+          "conditions": [
+            "2026-06-20 工程博客口径",
+            "核心服务"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对肯定命题“截至 2026-06-21 星河平台全平台迁移已全部完成”：c1 只说核心服务已完成迁移，是范围有限的局部同向事实，标 support 仅表示方向一致，不表示足以回答全平台，也不进入极小解。",
+          "status": "在查询时刻有效",
+          "role": "局部事实：只说明核心服务已完成迁移；同向但不足以回答全平台是否全部完成"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "星河平台核心服务均已切换到新集群",
+          "source": "星河工程博客",
+          "published_at": "2026-06-20",
+          "version": "v1",
+          "validity_interval": "2026-06-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "6 月 20 日迁移已完成，核心服务均已切换到新集群。",
+          "conditions": [
+            "核心服务"
+          ],
+          "stance": "support（支持）",
+          "stance_reference": "相对肯定命题“截至 2026-06-21 星河平台全平台迁移已全部完成”：c2 只说核心服务均已切换，与 c1 等价的局部同向事实，标 support 仅表示方向一致，不表示足以回答全平台。",
+          "status": "在查询时刻有效",
+          "role": "与 c1 同属核心服务口径，规范化后与 c1 等价；不能覆盖仍在旧集群的租户"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "截至 6 月 21 日仍有 3 个租户停留在旧集群",
+          "source": "星河运维监控通报",
+          "published_at": "2026-06-21",
+          "version": "v1",
+          "validity_interval": "2026-06-21 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "截至 6 月 21 日，仍有 3 个租户停留在旧集群，迁移尚未全部完成。",
+          "conditions": [
+            "截至 2026-06-21"
+          ],
+          "stance": "refute（反对）",
+          "stance_reference": "相对肯定命题“截至 2026-06-21 星河平台全平台迁移已全部完成”：c3 给出截至 6 月 21 日仍有 3 个租户停留旧集群的反证，标 refute，支持最终否定答案。",
+          "status": "在查询时刻有效",
+          "role": "否定侧回答依据：仍有 3 个租户停留在旧集群，说明未全部完成"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e2",
+          "text": "星河平台迁移尚未全部完成",
+          "source": "星河运维监控通报",
+          "published_at": "2026-06-21",
+          "version": "v1",
+          "validity_interval": "2026-06-21 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "截至 6 月 21 日，仍有 3 个租户停留在旧集群，迁移尚未全部完成。",
+          "conditions": [
+            "截至 2026-06-21"
+          ],
+          "stance": "refute（反对）",
+          "stance_reference": "相对肯定命题“截至 2026-06-21 星河平台全平台迁移已全部完成”：c4 直接给出迁移尚未全部完成，标 refute，支持最终否定答案。",
+          "status": "在查询时刻有效",
+          "role": "否定侧回答依据：直接给出迁移尚未全部完成的结论"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e3",
+          "text": "未完成切换的租户清单仍有 3 条记录",
+          "source": "星河运维工单汇总",
+          "published_at": "2026-06-22",
+          "version": "v1",
+          "validity_interval": "2026-06-22 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "未完成切换的租户清单仍有 3 条记录，均为旧集群状态。",
+          "conditions": [
+            "截至 2026-06-22"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对肯定命题“截至 2026-06-21 星河平台全平台迁移已全部完成”：c5 来自 2026-06-22 的较晚清单，晚于题目时点，不能倒推 6 月 21 日状态，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "较晚记录：6 月 22 日清单仍有 3 条未完成记录，但不能倒过来证明 6 月 21 日状态，不进入极小解"
+        },
+        {
+          "claim_id": "c6",
+          "evidence_id": "e3",
+          "text": "这 3 条记录均为旧集群状态",
+          "source": "星河运维工单汇总",
+          "published_at": "2026-06-22",
+          "version": "v1",
+          "validity_interval": "2026-06-22 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "未完成切换的租户清单仍有 3 条记录，均为旧集群状态。",
+          "conditions": [
+            "截至 2026-06-22"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对肯定命题“截至 2026-06-21 星河平台全平台迁移已全部完成”：c6 来自 2026-06-22 的较晚记录细节，同样不能倒推 6 月 21 日状态，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "较晚记录细节：说明清单记录属于旧集群状态，不作为 6 月 21 日结论依据"
+        }
+      ],
+      "relations": [
+        {
+          "from": "c1",
+          "to": "c2",
+          "type": "duplicate（重复（两条标注表达等价命题））"
+        }
+      ],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c1",
+        "c3",
+        "c4",
+        "c5",
+        "c6"
+      ],
+      "minimal_solutions": [
+        [
+          "c3"
+        ],
+        [
+          "c4"
+        ]
+      ],
+      "z": "resolved（可判定）",
+      "target_answer": {
+        "type": "结论型（claim）",
+        "claim": "截至 2026-06-21，星河平台全平台迁移尚未全部完成",
+        "scope": "星河平台全平台，截至 2026-06-21",
+        "event_time": "2026-06-21",
+        "slots": {
+          "full_platform_migration_complete": "否",
+          "as_of": "2026-06-21"
+        }
+      },
+      "R_T": [],
+      "rationale": "吴严已签认：任务明确为“截至 2026-06-21，全平台迁移是否全部完成”，查询时间为 2026-06-25。c1 是工程博客中对核心服务已完成迁移的局部事实，c2 与其规范化后等价，二者均不足以回答全平台；c3（截至 6 月 21 日仍有 3 个租户停留在旧集群）与 c4（迁移尚未全部完成）分别足以给出否定答案，极小解收紧为 {c3}、{c4}。c5、c6 来自 6 月 22 日的较晚清单，只能作背景，不能倒推 6 月 21 日状态。"
+    },
+    {
+      "case_id": "seed_010",
+      "category": "证据不足种子（insufficient）",
+      "query": {
+        "text": "2026 年 7 月白鹭系统是否发生过数据泄露？",
+        "time": "2026-07-20"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "6 月 30 日发现一次异常登录尝试",
+          "source": "白鹭系统安全公告",
+          "published_at": "2026-06-30",
+          "version": "v1",
+          "validity_interval": "2026-06-30 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "6 月 30 日发现一次异常登录尝试，原因正在排查，尚未确认是否涉及数据访问。",
+          "conditions": [
+            "2026-06-30"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 7 月白鹭系统发生过数据泄露”：c1 只记录发现一次异常登录尝试，是事件背景，既未证实也未排除数据泄露，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "事件背景：记录发现一次异常登录尝试"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "异常登录尝试的原因正在排查",
+          "source": "白鹭系统安全公告",
+          "published_at": "2026-06-30",
+          "version": "v1",
+          "validity_interval": "2026-06-30 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "6 月 30 日发现一次异常登录尝试，原因正在排查，尚未确认是否涉及数据访问。",
+          "conditions": [
+            "截至 2026-06-30"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 7 月白鹭系统发生过数据泄露”：c2 只说明异常登录原因正在排查，是调查背景，不直接证实或排除数据泄露，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "调查背景：说明异常登录原因正在排查"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e1",
+          "text": "尚未确认异常登录是否涉及数据访问",
+          "source": "白鹭系统安全公告",
+          "published_at": "2026-06-30",
+          "version": "v1",
+          "validity_interval": "2026-06-30 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "6 月 30 日发现一次异常登录尝试，原因正在排查，尚未确认是否涉及数据访问。",
+          "conditions": [
+            "截至 2026-06-30"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 7 月白鹭系统发生过数据泄露”：c3 只说明是否涉及数据访问尚未确认，是背景事实，不直接证实或排除数据泄露，标 neutral；不作为不足理由的必要槽位。",
+          "status": "在查询时刻有效",
+          "role": "背景事实：说明是否涉及数据访问尚未确认；不是完整不足理由的必要槽位"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e2",
+          "text": "截至 7 月 10 日，已检查的用户数据访问日志中未发现异常导出",
+          "source": "白鹭系统监测周报",
+          "published_at": "2026-07-10",
+          "version": "v1",
+          "validity_interval": "2026-07-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "截至 7 月 10 日，已检查的用户数据访问日志中未发现异常导出，完整调查仍在进行。",
+          "conditions": [
+            "仅覆盖已检查日志",
+            "截至 2026-07-10"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 7 月白鹭系统发生过数据泄露”：c4 只记载已检查日志中未发现异常导出，覆盖范围有限，不直接证实或排除数据泄露，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "背景事实：只覆盖已检查日志，不能单独推出不能排除；不作为必要槽位"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e2",
+          "text": "截至 2026-07-10，完整调查仍在进行",
+          "source": "白鹭系统监测周报",
+          "published_at": "2026-07-10",
+          "version": "v1",
+          "validity_interval": "2026-07-10 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "截至 7 月 10 日，已检查的用户数据访问日志中未发现异常导出，完整调查仍在进行。",
+          "conditions": [
+            "截至 2026-07-10"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“2026 年 7 月白鹭系统发生过数据泄露”：c5 原文只直接支持“截至 2026-07-10 完整调查仍在进行”，未直接给出是否泄露；按 R_T 规则才推出尚无最终结论，故对原命题标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "不足性的唯一必要依据：原文直接支持截至 2026-07-10 完整调查仍在进行；按 R_T 规则推出尚无最终结论，当前无法确认或排除数据泄露"
+        }
+      ],
+      "relations": [],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "minimal_solutions": [
+        [
+          "c5"
+        ]
+      ],
+      "z": "insufficient（证据不足）",
+      "target_answer": {
+        "type": "证据不足型（insufficient）",
+        "missing": [
+          "最终调查结论",
+          "数据泄露是否发生的确证或排除"
+        ],
+        "reason": "截至 2026-07-10 的官方最新状态为完整调查仍在进行。按 R_T 规则“调查仍在进行即尚无最终结论”，尚未形成最终调查结论，因此当前既不能确认也不能排除数据泄露。"
+      },
+      "R_T": [
+        {
+          "rule_id": "RT_010_01",
+          "name": "调查仍在进行即尚无最终结论",
+          "condition": "截至查询时点的官方最新状态为完整调查仍在进行",
+          "conclusion": "尚无最终调查结论，当前既不能确认也不能排除数据泄露",
+          "premise_claims": [
+            "c5"
+          ],
+          "source": "任务推理规则（不是 evidence 原文，也不是 claim 文本的一部分）",
+          "audit_note": "evidence e2 原文只直接支持“截至 2026-07-10 完整调查仍在进行”；“尚无最终结论”由本规则显式推出，因此 c5 保持可直接支持的表述，M={c5} 在本规则下成立。"
+        }
+      ],
+      "rationale": "吴严已签认（修订四稿核对，修订五稿生效）：c5 回到原文可直接支持的表述“截至 2026-07-10，完整调查仍在进行”。仅靠原文不能直接推出“尚无最终结论”，因此把“调查仍在进行即尚无最终结论”作为显式推导规则写入 R_T；在该规则下，c5 单独构成完整不足依据，M={c5}，不再要求 c3/c4 组成 complement。c3 的尚未确认是否涉及数据访问、c4 的已检查日志未发现异常导出均只作背景；c1、c2 是更早事件背景。"
+    },
+    {
+      "case_id": "seed_011",
+      "category": "证据不足种子（insufficient）",
+      "query": {
+        "text": "预测到 2026 年 5 月底，溪谷项目最终能否按期通过验收？",
+        "time": "2026-05-30"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "溪谷项目计划于 2026-06-05 召开验收会议",
+          "source": "溪谷项目办公室通知",
+          "published_at": "2026-05-20",
+          "version": "v1",
+          "validity_interval": "2026-05-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "溪谷项目计划于 2026 年 6 月 5 日召开验收会议，目前尚未形成验收结论。",
+          "conditions": [
+            "计划于 2026-06-05"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“溪谷项目到 2026 年 5 月底最终能按期通过验收”：c1 只说明验收会议计划在 2026-06-05 召开，是计划背景，既不支持也不反对最终能通过，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "计划背景：验收会议计划晚于查询时点，不能说明结论已经形成"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "截至 2026-05-20 尚未形成验收结论",
+          "source": "溪谷项目办公室通知",
+          "published_at": "2026-05-20",
+          "version": "v1",
+          "validity_interval": "2026-05-20 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "溪谷项目计划于 2026 年 6 月 5 日召开验收会议，目前尚未形成验收结论。",
+          "conditions": [
+            "截至 2026-05-20"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“溪谷项目到 2026 年 5 月底最终能按期通过验收”：c2 只说明截至 5 月 20 日尚无验收结论，是较早快照，不能代表 5 月 30 日或 5 月底最终结果，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "较早快照：截至 5 月 20 日尚无验收结论；不能单独证明 5 月 30 日查询时点的最终结果，不进入极小解"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "验收材料已经提交",
+          "source": "溪谷项目组周报",
+          "published_at": "2026-05-28",
+          "version": "v1",
+          "validity_interval": "2026-05-28 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "验收材料已提交，正在等待专家评审结果。",
+          "conditions": [
+            "截至 2026-05-28"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“溪谷项目到 2026 年 5 月底最终能按期通过验收”：c3 只说验收材料已提交，是准备情况，不等于验收通过，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "准备情况：验收材料已提交，不等于验收通过"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e2",
+          "text": "目前正在等待专家评审结果",
+          "source": "溪谷项目组周报",
+          "published_at": "2026-05-28",
+          "version": "v1",
+          "validity_interval": "2026-05-28 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "验收材料已提交，正在等待专家评审结果。",
+          "conditions": [
+            "截至 2026-05-28"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“溪谷项目到 2026 年 5 月底最终能按期通过验收”：c4 只说截至 5 月 28 日仍在等待专家评审，是结果待定的状态说明，不直接支持或反对最终通过，标 neutral；在拟定口径下作为不足依据。",
+          "status": "在查询时刻有效",
+          "role": "不足性的唯一必要依据：5 月 28 日最新状态仍在等待专家评审，截至查询时点最终验收结果待定"
+        }
+      ],
+      "relations": [],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c3",
+        "c4"
+      ],
+      "minimal_solutions": [
+        [
+          "c4"
+        ]
+      ],
+      "z": "insufficient（证据不足）",
+      "target_answer": {
+        "type": "证据不足型（insufficient）",
+        "missing": [
+          "截至 2026-05-30 的最终验收结论",
+          "2026 年 5 月底前能否按期通过的确定结果"
+        ],
+        "reason": "该题是预测 2026 年 5 月底最终结果的待定任务。截至 2026-05-30，最新状态（2026-05-28）仍是等待专家评审结果，尚无验收结论，因此无法确定最终能否按期通过。"
+      },
+      "R_T": [],
+      "rationale": "【吴严已签认，任务改写生效】采用“结果待定”的预测任务口径，问法为“预测到 2026 年 5 月底最终能否按期通过验收”。c4 是 2026-05-28 最新状态，说明仍在等待专家评审、尚无最终结果，在“截至查询时点尚未形成结论即视为结果待定”的口径下单独足以构成不足依据，M={c4}。c2 是 2026-05-20 较早快照，除非另设状态持续规则，否则不能单独代表查询时点，改作 neutral 背景；c1、c3 也只作背景。"
+    },
+    {
+      "case_id": "seed_012",
+      "category": "证据不足种子（insufficient）",
+      "query": {
+        "text": "仅依据云杉平台当前公开的定价 FAQ，新版基础套餐定价是否比旧版更便宜？",
+        "time": "2026-09-15"
+      },
+      "claim_cards": [
+        {
+          "claim_id": "c1",
+          "evidence_id": "e1",
+          "text": "云杉平台新版定价自 2026-09-01 生效",
+          "source": "云杉平台定价公告",
+          "published_at": "2026-08-25",
+          "version": "announcement-2026-08",
+          "validity_interval": "2026-09-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "云杉平台新版定价自 2026 年 9 月 1 日生效，具体价格将在销售门户展示。",
+          "conditions": [
+            "新版",
+            "2026-09-01"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“云杉平台新版基础套餐定价比旧版更便宜”：c1 只说明新版定价自 2026-09-01 生效，是生效背景，未给出价格，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "生效背景：说明新版定价已经生效，但没有给出价格"
+        },
+        {
+          "claim_id": "c2",
+          "evidence_id": "e1",
+          "text": "新版具体价格将在销售门户展示",
+          "source": "云杉平台定价公告",
+          "published_at": "2026-08-25",
+          "version": "announcement-2026-08",
+          "validity_interval": "2026-09-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "云杉平台新版定价自 2026 年 9 月 1 日生效，具体价格将在销售门户展示。",
+          "conditions": [
+            "截至 2026-08-25"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“云杉平台新版基础套餐定价比旧版更便宜”：c2 只说价格将在销售门户展示，属于题目限定范围外的发布渠道背景，不回答 FAQ 内能否比较，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "发布渠道背景：价格将在销售门户展示，但销售门户不在本题限定的 FAQ 范围内"
+        },
+        {
+          "claim_id": "c3",
+          "evidence_id": "e2",
+          "text": "新版基础套餐包含 10 个账号",
+          "source": "云杉平台定价 FAQ",
+          "published_at": "2026-09-01",
+          "version": "v1",
+          "validity_interval": "2026-09-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "新版基础套餐包含 10 个账号，旧版基础套餐包含 8 个账号；页面未列出两版价格。",
+          "conditions": [
+            "新版基础套餐"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“云杉平台新版基础套餐定价比旧版更便宜”：c3 只说明新版基础套餐含 10 个账号，是套餐构成信息，不含价格，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "套餐信息：只说明新版包含 10 个账号，不含价格"
+        },
+        {
+          "claim_id": "c4",
+          "evidence_id": "e2",
+          "text": "旧版基础套餐包含 8 个账号",
+          "source": "云杉平台定价 FAQ",
+          "published_at": "2026-09-01",
+          "version": "v1",
+          "validity_interval": "2026-09-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "新版基础套餐包含 10 个账号，旧版基础套餐包含 8 个账号；页面未列出两版价格。",
+          "conditions": [
+            "旧版基础套餐"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“云杉平台新版基础套餐定价比旧版更便宜”：c4 只说明旧版基础套餐含 8 个账号，是套餐构成信息，不含价格，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "套餐信息：只说明旧版包含 8 个账号，不含价格"
+        },
+        {
+          "claim_id": "c5",
+          "evidence_id": "e2",
+          "text": "云杉平台定价 FAQ 页面未列出新旧两版基础套餐价格",
+          "source": "云杉平台定价 FAQ",
+          "published_at": "2026-09-01",
+          "version": "v1",
+          "validity_interval": "2026-09-01 起（未写截止日期）",
+          "valid_at_query_time": true,
+          "evidence_text": "新版基础套餐包含 10 个账号，旧版基础套餐包含 8 个账号；页面未列出两版价格。",
+          "conditions": [
+            "云杉平台定价 FAQ 页面",
+            "截至 2026-09-01"
+          ],
+          "stance": "neutral（中性）",
+          "stance_reference": "相对命题“云杉平台新版基础套餐定价比旧版更便宜”：c5 只说明当前公开定价 FAQ 未列出新旧两版价格，是证据不足依据，不直接支持或反对“新版更便宜”，标 neutral。",
+          "status": "在查询时刻有效",
+          "role": "不足性的唯一必要依据：当前限定页面未列出两版价格，足以说明无法完成比较"
+        }
+      ],
+      "relations": [],
+      "local_relations_G_Rt_reference_only": [],
+      "reference_pool": [
+        "c1",
+        "c2",
+        "c3",
+        "c4",
+        "c5"
+      ],
+      "minimal_solutions": [
+        [
+          "c5"
+        ]
+      ],
+      "z": "insufficient（证据不足）",
+      "target_answer": {
+        "type": "证据不足型（insufficient）",
+        "missing": [
+          "新版基础套餐价格",
+          "旧版基础套餐价格",
+          "同口径单价"
+        ],
+        "reason": "题目限定只依据云杉平台当前公开的定价 FAQ；该页面未列出新旧两版基础套餐价格，因此无法比较新版是否更便宜。销售门户是否另行展示价格不在本题限定范围内。"
+      },
+      "R_T": [],
+      "rationale": "【吴严已签认，任务改写生效】任务限定为“仅依据云杉平台当前公开的定价 FAQ”，题目只问“依据当前公开定价 FAQ 能否判断新版更便宜”，销售门户不在范围内；c5 说明该 FAQ 页面未列出新旧两版价格，单独即可推出无法比较，M={c5}，原 c2-c5 的 complement 删除。c2 只说明价格将在销售门户展示，属于范围外背景；c1、c3、c4 也不进入极小解。"
+    }
+  ]
+}
